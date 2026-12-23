@@ -1,0 +1,87 @@
+# Java and JVM
+*.class
+*.jar
+*.war
+*.ear
+!.mvn/wrapper/maven-wrapper.jar
+*.log
+*.ctxt
+hs_err_pid*
+replay_pid*
+
+# Maven
+target/
+.mvn/timing.properties
+
+# Eclipse build output
+bin/
+
+# Spring Boot
+application-local.yml
+application-local.yaml
+application-secret.yml
+application-secret.yaml
+
+# Gradle, if introduced later
+.gradle/
+build/
+out/
+
+# Node.js and frontend build output
+node_modules/
+dist/
+coverage/
+.nyc_output/
+.vite/
+.cache/
+*.tsbuildinfo
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+
+# Private application data
+data/
+*.dat
+*.dump
+*.bak
+*.backup
+*.db
+*.sqlite
+*.sqlite3
+*.sql.gz
+
+# Eclipse
+.classpath
+.project
+.settings/
+.metadata/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code workspace metadata
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary and editor files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
